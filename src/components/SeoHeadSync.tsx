@@ -32,8 +32,16 @@ export function SeoHeadSync({ currentFocus }: SeoHeadSyncProps) {
     setMetaTag('meta[property="og:title"]', title);
     setMetaTag('meta[property="og:description"]', description);
     setMetaTag('meta[property="og:url"]', canonicalUrl);
+    setMetaTag(
+      'meta[property="og:image"]',
+      `${window.location.origin}/src/assets/images/ai_income_dashboard_1796715801937.jpg`,
+    );
     setMetaTag('meta[name="twitter:title"]', title);
     setMetaTag('meta[name="twitter:description"]', description);
+    setMetaTag(
+      'meta[name="twitter:image"]',
+      `${window.location.origin}/src/assets/images/ai_income_dashboard_1796715801937.jpg`,
+    );
 
     const canonicalLink = document.querySelector<HTMLLinkElement>('link[rel="canonical"]');
     if (canonicalLink) {

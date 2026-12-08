@@ -15,17 +15,17 @@ export const DEFAULT_BASE_URL = 'https://www.jvzoo.com/c/2904649/449511';
 
 export const STITCH_IMAGES = {
   dashboard: {
-    src: 'https://lh3.googleusercontent.com/aida/ALJJyrDMKg4seiFNZPlUif99C48vHLsAE3L6xVpUTrMEUulbIwzMSdDOZMuy6gD5z_RthNGHGcAm0asI-gmG9vRv37iL2phlRKJV5X-J-ukGkaOdYl-9pGfGwE_TuyyQUeeWkMZjNpDMLnGG7x0SiRTVVDTzNGXHjk8YPzTbt9mu7Z2_QA0z7V6tfukP886ci3wAnYqfHasZ2ehTNtMe_BHj3uAc735Dif8ajHOP54SvWd2khsb2OPzNYuTuunREBSCe',
+    src: '/src/assets/images/ai_income_dashboard_1796715801937.jpg',
     alt: 'Dark-mode AI Income Machine workflow and analytics dashboard preview',
     variant: 'dashboard' as const,
   },
   mobileWorkflow: {
-    src: 'https://lh3.googleusercontent.com/aida/ALJJyrD_6Nm9UHymaeRxQTa7N2DiTAoLDnZqi-2e5SdKs0-L7goPgsOLCUTEAIAcnnsCuvFqQAE6QXlJ0D6MN6rEqhOWlmWTOg8-UqUIFoFqB04rX4v28GNf85M2xtnUGFlp3ymlA_aZWrpDTgIYgVeHSAHbG_zt1Ea-kH91iglRwhf1EDZpJ8C9p1-FSUdKH5JDOuPgO0jsnyQp44QbwQQ62LVXgk631QE7_R2yXBjc9dRYLs9k-lcbn4ioCk_rSeM',
+    src: '/src/assets/images/mobile_ai_workflow_1796715802692.jpg',
     alt: 'Smartphone displaying a 24/7 AI automation workflow interface in dark mode',
     variant: 'mobile' as const,
   },
   checklistBlueprint: {
-    src: 'https://lh3.googleusercontent.com/aida/ALJJyrBgG_eIwwCQJj0rLYlHeX9b5d_-G9kH4Q2m1hI7RMpYXOB339u-rH57l9TC7kfngB6iUMP-zaAb0mmDemZm747w2qi0M98ANJHofZfQCr8bf6EjrKLD4aICUTvzjBJximeuB6tTUWpHmSj4OA6r9RyEc9qluXnSBxelG6C4j6andRsAMKf1kY51CGYql0h3A-lG0Abs5bIbcCPuSgtq5gKhJsv53tp-ppqOJmIfIQ6I94sPUkmn5-fchbDIZ80',
+    src: '/src/assets/images/checklist_blueprint_1796715801109.jpg',
     alt: '3D dark-mode illustration of the AI Income Starter Checklist and funnel blueprint',
     variant: 'blueprint' as const,
   },
