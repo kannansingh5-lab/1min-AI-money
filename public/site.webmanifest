@@ -1,0 +1,10 @@
+{
+  "name": "SmartBuzz — 2-Minute AI Income Builder Review",
+  "short_name": "SmartBuzz",
+  "description": "Independent review, realistic workflow breakdown, and free AI Income Starter Checklist.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070b1a",
+  "theme_color": "#070b1a",
+  "lang": "en"
+}

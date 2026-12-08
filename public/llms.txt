@@ -1,0 +1,21 @@
+# SmartBuzz (smartbuzz.store)
+
+> Independent reviews, workflow breakdowns, and practical AI checklists for digital builders.
+
+## Primary Editorial Page
+- [2-Minute AI Income Builder Review & Starter Checklist](/): Honest breakdown of the Build Your AI Income Machine — Free 2-Minute Builder funnel on JVZoo, including setup time, device compatibility, realistic expectations, pros and considerations, interactive workflow focus selector, and a free 4-step AI Income Starter Checklist.
+
+## Tailored Workflow Tracks
+- [Side Income Focus](/?focus=side-income): Designed for part-time builders aiming to pair a lean AI workflow with a single affiliate or digital offer in 4–6 hours per week.
+- [Digital Workflows Focus](/?focus=digital-workflows): Focused on turning repetitive research, formatting, and content prep into documented, repeatable AI SOPs.
+- [Content & Funnels Focus](/?focus=content-funnels): Built for creators who want search-friendly articles, lead magnets, and email follow-ups working together.
+- [Skill Building Focus](/?focus=skill-building): Ideal for learners building practical prompt engineering, landing-page copy, and digital marketing fundamentals.
+
+## Technical SEO & Discovery
+- [XML Sitemap](/sitemap.xml)
+- [Robots.txt](/robots.txt)
+- [Web App Manifest](/site.webmanifest)
+
+## Contact & Compliance
+- Contact: support@smartbuzz.store
+- Affiliate Disclosure: SmartBuzz participates in affiliate marketing programs including JVZoo. No earnings are guaranteed.
