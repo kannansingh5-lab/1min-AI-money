@@ -10,13 +10,14 @@ const PORT = Number(process.env.PORT) || 3000;
 const isDev = process.env.NODE_ENV === 'development';
 
 function getOrigin(req: express.Request): string {
-  const protoHeader = req.headers['x-forwarded-proto'];
-  const proto =
-    (Array.isArray(protoHeader) ? protoHeader[0] : protoHeader)?.split(',')[0]?.trim() ||
-    req.protocol ||
-    'https';
   const host = req.get('host');
   if (host) {
+    const isLocal = host.startsWith('localhost') || host.startsWith('127.0.0.1');
+    const protoHeader = req.headers['x-forwarded-proto'];
+    const forwardedProto = (Array.isArray(protoHeader) ? protoHeader[0] : protoHeader)
+      ?.split(',')[0]
+      ?.trim();
+    const proto = isLocal ? forwardedProto || req.protocol || 'http' : 'https';
     return `${proto}://${host}`;
   }
   if (process.env.APP_URL && /^https?:\/\//i.test(process.env.APP_URL)) {
@@ -47,6 +48,7 @@ async function startServer() {
       { loc: `${origin}/?focus=digital-workflows`, priority: '0.9', includeImages: false },
       { loc: `${origin}/?focus=content-funnels`, priority: '0.9', includeImages: false },
       { loc: `${origin}/?focus=skill-building`, priority: '0.9', includeImages: false },
+      { loc: `${origin}/sitemap`, priority: '0.6', includeImages: false },
     ];
 
     const imagesXml = `
@@ -82,6 +84,34 @@ async function startServer() {
 `;
 
     res.type('application/xml; charset=utf-8').send(xml);
+  });
+
+  // Dynamic Sitemap Index
+  app.get('/sitemap_index.xml', (req, res) => {
+    const origin = getOrigin(req);
+    const xml = `<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap>
+    <loc>${escapeXml(origin)}/sitemap.xml</loc>
+    <lastmod>2026-12-08</lastmod>
+  </sitemap>
+</sitemapindex>
+`;
+    res.type('application/xml; charset=utf-8').send(xml);
+  });
+
+  // Plain-text Sitemap
+  app.get('/sitemap.txt', (req, res) => {
+    const origin = getOrigin(req);
+    const lines = [
+      `${origin}/`,
+      `${origin}/?focus=side-income`,
+      `${origin}/?focus=digital-workflows`,
+      `${origin}/?focus=content-funnels`,
+      `${origin}/?focus=skill-building`,
+      `${origin}/sitemap`,
+    ];
+    res.type('text/plain; charset=utf-8').send(`${lines.join('\n')}\n`);
   });
 
   // Dynamic robots.txt pointing to live sitemap URL

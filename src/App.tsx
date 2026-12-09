@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { DashboardPreviewSection } from './components/DashboardPreviewSection';
 import { EditorialSections } from './components/EditorialSections';
 import { FaqAndCtaSection, SiteFooter } from './components/FaqAndFooter';
@@ -21,6 +21,15 @@ function getInitialFocus(): FocusSlug {
 export default function App() {
   const [currentFocus, setCurrentFocus] = useState<FocusSlug>(getInitialFocus);
   const [currentBaseUrl, setCurrentBaseUrl] = useState<string>(DEFAULT_BASE_URL);
+
+  useEffect(() => {
+    if (window.location.pathname === '/sitemap') {
+      const el = document.getElementById('sitemap');
+      if (el) {
+        el.scrollIntoView({ behavior: 'smooth' });
+      }
+    }
+  }, []);
 
   return (
     <div className="min-h-screen text-[#f1f5f9]">
