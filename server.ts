@@ -93,9 +93,13 @@ async function startServer() {
   });
 
   if (isDev) {
+    app.use(express.static(path.resolve(__dirname, 'public'), { index: false }));
     const { createServer: createViteServer } = await import('vite');
     const vite = await createViteServer({
-      server: { middlewareMode: true },
+      server: {
+        middlewareMode: true,
+        allowedHosts: true,
+      },
       appType: 'spa',
     });
     app.use(vite.middlewares);
